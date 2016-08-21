@@ -12,7 +12,9 @@
 ## Schematic
 - JP1 USB programmer port pins 1 = RXD, 2 = TXD, 3 = GND 
 - JP2 Connector for DHT11/DHT22 module, NOTE we give 5V to this module, some older  modules works better with 5V DC
-- JP3 Jummper pins for enable ESP8266 flash mode, remove jummper when running. If flash mode is enable during running, it may cause ESP rebootin problem.
+- JP3 Jummper pins for enable ESP8266 flash mode, remove jumpper when running. If flash mode is enable during running, it 
+may cause ESP re-booting problem.
+- JP4 reset pin, connect to ground for HW reset
 - 5V-IN pins for input 5V DC, pns 1 = 5V, 2 = GND
 - 3V-OUT Connector for DC 5V to 3.3V Step-Down Power Supply
 
