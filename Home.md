@@ -9,10 +9,10 @@
 
 # Schematic and PCB design
 
-Schematic
+## Schematic
  ![](https://github.com/taiffu/overseer/blob/master/images/sch.jpg)
 
-PCB overview
+## PCB overview
 ![](https://github.com/taiffu/overseer/blob/master/images/board.png)
 
 # Update ESP8266 Arduino compatible flash
