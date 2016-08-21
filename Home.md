@@ -10,6 +10,11 @@
 # Schematic and PCB design
 
 ## Schematic
+JP1 USB programmer port pins 1 = RXD, 2 = TXD, 3 = GND 
+JP2 Connector for DHT11/DHT22 module, NOTE we give 5V to this module, some older  modules works better with 5V DC
+5V-IN pins for input 5V DC, pns 1 = 5V, 2 = GND
+3V-OUT Connector for DC 5V to 3.3V Step-Down Power Supply
+
  ![](https://github.com/taiffu/overseer/blob/master/images/sch.jpg)
 
 ## PCB overview
