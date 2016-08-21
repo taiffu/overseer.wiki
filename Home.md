@@ -5,4 +5,10 @@
 
 # Schematic and PCB design
 
- 
+Schematic
+ ![](https://github.com/taiffu/overseer/blob/master/images/sch.jpg)
+
+PCB overview
+![](https://github.com/taiffu/overseer/blob/master/images/board.png)
+
+
