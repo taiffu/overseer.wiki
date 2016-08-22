@@ -30,6 +30,9 @@ may cause ESP re-booting problem.
 - [XTCOM_UTIL for flash ESP8266](https://github.com/taiffu/overseer/raw/master/tools/xtcom_util.zip)
 
 ## Connecting ESP8266 to FT232RL
+IMPORTANT! Before you start connect FT232RL pins to ESP8266 chip, ensure that FT232RL output voltage is set to 3.3V
+Over voltage may kill you ESP8266.
+
 [TODO:image comes here]
 
 ## Flashing firmware
